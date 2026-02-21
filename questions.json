@@ -1,0 +1,318 @@
+{
+  "heading": "G6_Money",
+  "topics": [
+    {
+      "heading": "Money",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "How much money is shown?<br>$8.47 + $5.68<br>Answer: ______ dollars ______ cents"
+    ],
+    "input": ["",""],
+    "answer": ["14","15"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Subtract and find the amount of money left.<br>$18.30 − $9.85<br>Answer: ______ dollars ______ cents"
+    ],
+    "input": ["",""],
+    "answer": ["8","45"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Multiply and find the amount of money.<br>$2.75 × 8<br>Answer: ______ dollars ______ cents"
+    ],
+    "input": ["",""],
+    "answer": ["22","00"],
+    "isDecimal": true
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Divide and find the amount of money.<br>$21.60 ÷ 6<br>Answer: ______ dollars ______ cents"
+    ],
+    "input": ["",""],
+    "answer": ["3","60"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Rose has 8 coins in her purse. All the coins are one-dollar coins and five-cent coins. Altogether, the coins are worth $1.35.<br>How many of each type of coin does Rose have?"
+    ],
+    "options": [
+      { "text": "5 one-dollar coins and 3 five-cent coins" },
+      { "text": "6 one-dollar coins and 2 five-cent coins" },
+      { "text": "3 one-dollar coins and 5 five-cent coins" },
+      { "text": "1 one-dollar coin and 7 five-cent coins" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Sophia has three $1 coins and four 50¢ coins.<br> How much money does Sophia have in total?"
+    ],
+    "options": [
+      { "text": "$4.00" },
+      { "text": "$4.50" },
+      { "text": "$5.00" },
+      { "text": "$5.50" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Daniel has two $2 coins, two $1 coins, and five 20¢ coins.<br> How much money does Daniel have altogether?"
+    ],
+    "options": [
+      { "text": "$6.80" },
+      { "text": "$6.00" },
+      { "text": "$7.40" },
+      { "text": "$7.00" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Maya has one $10 note, one $1 coin, four 20¢ coins and two 10¢ coins.<br> How much money does Maya have?"
+    ],
+    "options": [
+      { "text": "$11.80" },
+      { "text": "$12.00" },
+      { "text": "$12.20" },
+      { "text": "$12.40" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Ethan has four $2 coins and one 50¢ coin. He buys a toy costing $6.30.<br> How much money does he have left?"
+    ],
+    "options": [
+      { "text": "$1.70" },
+      { "text": "$2.20" },
+      { "text": "$2.50" },
+      { "text": "$3.20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Lily has one $20 note and buys a book costing $13.75.<br> How much change should she receive?"
+    ],
+    "options": [
+      { "text": "$5.25" },
+      { "text": "$6.15" },
+      { "text": "$6.25" },
+      { "text": "$7.25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Ryan has one $10 note and three 20¢ coins. A game costs $10.90.<br> How much more money does Ryan need?"
+    ],
+    "options": [
+      { "text": "$0.30" },
+      { "text": "$0.50" },
+      { "text": "$0.70" },
+      { "text": "$1.10" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A sandwich costs $2.40. Ella has five $1 coins and one $2 coin.<br> How many sandwiches can she buy?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "One eraser costs 75¢. Alex has five $1 coins.<br> How much money will he have left after buying 4 erasers?"
+    ],
+    "options": [
+      { "text": "$1.00" },
+      { "text": "$2.00" },
+      { "text": "$2.50" },
+      { "text": "$3.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A bottle of water costs $1.65. Noah has one $10 note.<br> How much money will he have left after buying 3 bottles?"
+    ],
+    "options": [
+      { "text": "$4.05" },
+      { "text": "$4.95" },
+      { "text": "$5.05" },
+      { "text": "$6.05" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A movie ticket costs $7.25. Sam has two $10 notes.<br> How much change will he receive after buying 2 tickets?"
+    ],
+    "options": [
+      { "text": "A) $4.00" },
+      { "text": "B) $4.50" },
+      { "text": "C) 450¢" },
+      { "text": "Both B and C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "$8.00 is shared equally among 4 children.<br> How much does each child get?"
+    ],
+    "options": [
+      { "text": "$1.50" },
+      { "text": "$2.00" },
+      { "text": "$2.50" },
+      { "text": "$3.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A packet of crayons costs $12.00. 6 friends share the cost equally. <br>How much does each friend pay?"
+    ],
+    "options": [
+      { "text": "$2.00" },
+      { "text": "$2.50" },
+      { "text": "$1.50" },
+      { "text": "$6.00" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A total of $15.00 is collected and shared among 5 students.<br> How much does each student receive?"
+    ],
+    "options": [
+      { "text": "$2.50" },
+      { "text": "$3.00" },
+      { "text": "$3.50" },
+      { "text": "$4.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Five identical toys cost $22.50 altogether.<br> What is the cost of one toy?"
+    ],
+    "options": [
+      { "text": "$4.00" },
+      { "text": "$4.50" },
+      { "text": "$5.00" },
+      { "text": "$5.50" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A packet contains 3 notebooks and costs $3.60. A boy has $18.00 and gets $3.60 back.<br> How many notebooks did he buy?"
+    ],
+    "options": [
+      { "text": "9" },
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "A packet contains 5 juice boxes and costs $4.00. A girl has $24.00 and gets $4.00 change.<br> How many juice boxes did she buy?"
+    ],
+    "options": [
+      { "text": "20" },
+      { "text": "25" },
+      { "text": "30" },
+      { "text": "35" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Four friends collect eight $2 coins and four $1 coins.<br> How much does each friend get?"
+    ],
+    "options": [
+      { "text": "$4.00" },
+      { "text": "$6.00" },
+      { "text": "$7.00" },
+      { "text": "$5.00" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "A box costs $14.85. A woman has $20.00.<br> How much money will she have left?"
+    ],
+    "options": [
+      { "text": "$4.15" },
+      { "text": "$5.15" },
+      { "text": "$6.15" },
+      { "text": "$7.15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A boy has one $10 note, two $1 coins and four 20¢ coins. He buys 2 pens costing $2.60 each.<br> How much money does he have left?"
+    ],
+    "options": [
+      { "text": "$5.20" },
+      { "text": "$5.40" },
+      { "text": "$5.60" },
+      { "text": "$7.60" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "One book costs $2.15. A girl has $15.00<br> What is the maximum number of books she can buy?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
